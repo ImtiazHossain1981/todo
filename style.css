@@ -1,0 +1,30 @@
+body {
+
+    background-color: rgb(237, 247, 106);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    height: 500px;
+}
+
+div{
+    gap: 10px;
+    border: 2px solid black;
+    padding: 50px;
+    border-radius: 6px;
+}
+
+.Imtiaz{
+    border: None;
+
+}
+     
+
+.Hossain{
+     background-color: rgb(228, 136, 82);
+     border: none;
+     border-radius: 2px;
+
+     
+}
